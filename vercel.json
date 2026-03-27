@@ -1,7 +1,5 @@
 {
-  "buildCommand": "npx vercel build",
   "outputDirectory": ".",
-  "framework": null,
   "rewrites": [
     {"source": "/(.*)", "destination": "/index.html"}
   ]
